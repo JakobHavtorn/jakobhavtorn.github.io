@@ -105,12 +105,6 @@ figure {
   mask-image: linear-gradient(to right, #000 82%, transparent 100%);
 }
 
-.figure-caption {
-  margin-top: 0.5rem;
-  font: 400 0.78rem/1.55 var(--mono);
-  color: var(--ink-soft);
-}
-
 .bio {
   margin-top: 1.35rem;
   max-width: 34rem;
