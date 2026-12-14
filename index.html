@@ -1,263 +1,218 @@
 <!doctype html>
-
 <html lang="en">
+
 <head>
 	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
 
 	<title>Jakob D. Havtorn</title>
+	<meta name="description" content="Jakob D. Havtorn, Tech Lead for Speech Recognition at Corti in Copenhagen. Machine learning researcher in medical speech recognition, deep generative models and uncertainty quantification.">
+	<meta name="author" content="Jakob D. Havtorn">
+	<meta name="color-scheme" content="light dark">
 
-	<meta name="description" content="The HTML5 Herald">
-	<meta name="author" content="SitePoint">
+	<meta property="og:type" content="profile">
+	<meta property="og:title" content="Jakob D. Havtorn">
+	<meta property="og:description" content="Tech Lead for Speech Recognition at Corti. Machine learning researcher in medical speech recognition, deep generative models and uncertainty quantification.">
 
-	<link rel="stylesheet" href="css/styles.css?v=1.0">
-	<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Noto+Serif:700|Raleway:200,600">
-    <link rel="stylesheet" href="https://fonts.googleapis.com/icon?family=Material+Icons">
+	<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23101a1d'/%3E%3Crect x='7' y='12' width='4' height='8' fill='%233b8584'/%3E%3Crect x='14' y='8' width='4' height='16' fill='%2321918c'/%3E%3Crect x='21' y='10' width='4' height='12' fill='%23fde725'/%3E%3C/svg%3E">
 
-	<style>
-
-        body {
-            margin-left: 10px;
-            font-family: 'Raleway', sans-serif;
-        }
-
-        p {
-            margin-left: 50px;
-            width: 800px;
-        }
-
-        a {
-            text-decoration: none;
-            color: grey;
-        }
-
-		h1#pagetitle {
-			text-align: left;
-            margin-bottom: 30px;
-			margin-left: 0px;
-			/* font-family: 'Noto Serif', serif; */
-			font-size: 36px;
-			}
-
-		h2 {
-			font-size: 21px;
-			text-align: left;
-			/* font-family: 'Noto Serif', serif; */
-			margin-top: 25px;
-		}
-
-		hr {
-			width: 350px;
-            margin-left: 5px;
-			margin-bottom: 20px;
-		}
-
-        table {
-            margin-left: 50px;
-            margin-right:auto;
-            margin-bottom: 30px;
-        }
-        td { 
-            padding: 5px;
-            padding-bottom: 20px;
-            line-height: 24px;
-            font-family: 'Raleway', sans-serif;
-            text-align: left;
-        }
-        table#des td {
-            width: 800px;
-        }
-        table#exp td {
-			width: 800px;
-		}
-		table#edu td {
-			width: 800px;
-		}
-		table#pub td {
-			width: 800px;
-		}
-
-        span.role {
-            font-weight: 600;
-		}
-        
-		span.title {
-            font-weight: 600;
-		}
-        span.author {
-        }
-        span.journal {
-            font-style: italic;
-        }
-        span.link {
-        }
-
-        .material-icons {
-            font-family: 'Material Icons';
-            font-weight: normal;
-            font-style: normal;
-            font-size: 17px;  /* Preferred icon size */
-
-            /* Support for all WebKit browsers. */
-            -webkit-font-smoothing: antialiased;
-            /* Support for Safari and Chrome. */
-            text-rendering: optimizeLegibility;
-
-            /* Support for Firefox. */
-            -moz-osx-font-smoothing: grayscale;
-
-            /* Support for IE. */
-            font-feature-settings: 'liga';
-            }
-
-	</style>
-
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=STIX+Two+Text:ital,wght@0,400;0,600;1,400&family=IBM+Plex+Mono:wght@400;500&display=swap">
+	<link rel="stylesheet" href="css/styles.css?v=2.0">
 </head>
 
 <body>
-	<script src="js/scripts.js"></script>
+	<main class="wrap">
+		<header>
+			<h1>Jakob D. Havtorn</h1>
+			<p class="role">Tech Lead, Speech Recognition at Corti</p>
 
-	<h1 id='pagetitle'>Jakob D. Havtorn</h1>
+			<figure class="rise">
+				<img class="spectrogram" src="assets/spectrogram.svg" alt="" width="768" height="160" decoding="async">
+				<figcaption class="figure-caption">figure 0, a synthetic spectrogram, 96 by 20 mel cells, viridis colormap. There is no audio, only speech-shaped noise.</figcaption>
+			</figure>
 
-    <p>
-        I'm an Industrial PhD Student with the Technical University of Denmark and Corti.ai. <br><br>
-        I work with deep generative models for representation learning and uncertainty quantification.
-        I'm interested in efficient and robust inference, e.g. using variational methods, unsupervised, semi-supervised and self-supervised learning.
-        I currently put these methods to work in natural language processing applications including speech recognition and large language models.
-    </p>
+			<p class="bio">I lead the speech recognition team at <a href="https://corti.ai">Corti</a> in Copenhagen. We build real-time, medical-grade speech recognition: systems that turn clinical conversation into precise, structured text.</p>
+			<p class="bio">My research is in deep generative models and uncertainty quantification, from my industrial PhD with DTU and Corti: machine learning that knows what it does not know. I use it daily to build transcription that is correct where it matters, and honest when it is not.</p>
 
-    <h2>Links</h2>
-    <hr>
-    <p>Here are links to my most recent CV and my scholar, LinkedIn and Twitter pages</p>
-    <table id='links'>
-        <tr>
-            <td>
-                <span class="link"> </span><a target="_blank" href=data/cv.pdf><span class="material-icons">open_in_new</span></a> CV</span><br>
-                <span class="link"> </span><a target="_blank" href=https://scholar.google.com/citations?user=azrs0T8AAAAJ&hl=da&authuser=1><span class="material-icons">open_in_new</span></a> Google Scholar</span><br>
-                <span class="link"> </span><a target="_blank" href=https://www.linkedin.com/in/jakobhavtorn><span class="material-icons">open_in_new</span></a> LinkedIn</span><br>
-                <span class="link"> </span><a target="_blank" href=https://twitter.com/JakobHavtorn><span class="material-icons">open_in_new</span></a> Twitter</span>
-            </td>
-        </tr>
-    </table>
+			<nav class="contact" aria-label="Profiles">
+				<a href="data/cv.pdf">CV (PDF)</a>
+				<a href="https://scholar.google.com/citations?user=azrs0T8AAAAJ&amp;hl=en">Google Scholar</a>
+				<a href="https://github.com/JakobHavtorn">GitHub</a>
+				<a href="https://www.linkedin.com/in/jakobhavtorn">LinkedIn</a>
+				<a href="https://x.com/JakobHavtorn">X</a>
+			</nav>
+		</header>
 
-	<h2>Selected publications</h2>
-	<hr></hr>
-    <p>Below is a selection of my published papers. For a complete list, see my scholar page.</p>
-    <table id='pub'>
-        <tr>
-            <td>
-                <span class='title'>Hierarchical VAEs Know What They Don't Know</span><br>
-                <span class='author'>Jakob D. Havtorn, Jes Frellsen, Søren Hauberg, Lars Maaløe.</span><br>
-                <span class='journal'>Proceedings of the 38th International Conference on Machine Learning (ICML 2021).</span>
-                <a href="http://proceedings.mlr.press/v139/havtorn21a.html" target="_blank"><span class="material-icons">open_in_new</span></a>
-            </td>
-        </tr>
-        <tr>
-            <td>
-                <span class='title'>Self-supervised speech representation learning: A review</span><br>
-                <span class='author'>Abdelrahman Mohamed, Hung-yi Lee, Lasse Borgholt, Jakob D Havtorn, Joakim Edin, Christian Igel, Katrin Kirchhoff, Shang-Wen Li, Karen Livescu, Lars Maaløe, Tara N Sainath, Shinji Watanabe.</span><br>
-                <span class='journal'>IEEE Journal of Selected Topics in Signal Processing.</span>
-                <a href="https://arxiv.org/abs/2205.10643" target="_blank"><span class="material-icons">open_in_new</span></a>
-            </td>
-        </tr>
-        <tr>
-            <td>
-                <span class='title'>MSViT: Dynamic Mixed-Scale Tokenization for Vision Transformers</span><br>
-                <span class='author'>Jakob D. Havtorn, Amelie Royer, Tijmen Blankevoort, Babak Ehteshami Bejnordi.</span><br>
-                <span class='journal'>ICCV 2023 Workshop on New Ideas in Vision Transformers.</span>
-                <a href="https://arxiv.org/abs/2307.02321" target="_blank"><span class="material-icons">open_in_new</span></a>
-            </td>
-        </tr>
-        <tr>
-            <td>
-                <span class='title'>Automated Medical Coding on MIMIC-III and MIMIC-IV: A Critical Review and Replicability Study</span><br>
-                <span class='author'>Joakim Edin, Alexander Junge, Jakob D. Havtorn, Lasse Borgholt, Maria Maistro, Tuukka Ruotsalo, Lars Maaløe.</span><br>
-                <span class='journal'>Proceedings of the 46th International ACM SIGIR Conference on Research and Development in Information Retrieval (SIGIR 2023).</span>
-                <a href="https://arxiv.org/abs/2304.10909" target="_blank"><span class="material-icons">open_in_new</span></a>
-            </td>
-        </tr>
+		<section aria-labelledby="publications">
+			<h2 id="publications">Selected publications</h2>
+			<p class="lede">Newest first. The full list is on Google Scholar.</p>
 
-        <!-- <tr>
-            <td>
-                <span class='title'>Do end-to-end speech recognition models care about context</span><br>
-                <span class='author'>Lasse Borgholt, Jakob D. Havtorn, Željko Agić, Anders Søgaard, Lars Maaløe, Christian Igel.</span><br>
-                <span class='journal'>Proceedings of the 21st Annual Conference of the International Speech Communication Association (Interspeech 2021).</span>
-                <a href="https://ieeexplore.ieee.org/abstract/document/9893562" target="_blank"><span class="material-icons">open_in_new</span></a>
-            </td>
-        </tr>
-        <tr>
-            <td>
-                <span class='title'>MultiQT: Multimodal learning for real-time question tracking in speech</span><br>
-                <span class='author'>Jakob D Havtorn, Jan Latko, Joakim Edin, Lasse Borgholt, Lars Maaløe, Lorenzo Belgrano, Nicolai F Jacobsen, Regitze Sdun, Željko Agić.</span><br>
-                <span class='journal'>Proceedings of the 58th Annual Meeting of the Association for Computational Linguistics (ACL 2020).</span>
-                <a href="https://aclanthology.org/2020.acl-main.215/" target="_blank"><span class="material-icons">open_in_new</span></a>
-            </td>
-        </tr> -->
-    </table>
+			<ol class="entries">
+				<li class="entry">
+					<span class="when">2026</span>
+					<div>
+						<h3><a href="https://arxiv.org/abs/2605.16545">Symphony for Speech-to-Text: Supporting Real-Time Medical Voice Interfaces</a></h3>
+						<p class="authors">Arne Nix, Robert James, Lasse Borgholt, Anna B. Ekner, Lana Krumm, Julius Severin, Dan Engel, Lars Maaløe, <strong>Jakob Havtorn</strong></p>
+						<p class="venue">arXiv preprint.</p>
+						<p class="tags"><a href="https://arxiv.org/abs/2605.16545">[arXiv]</a><a href="https://huggingface.co/corti">[datasets]</a></p>
+					</div>
+				</li>
+				<li class="entry">
+					<span class="when">2026</span>
+					<div>
+						<h3><a href="https://arxiv.org/abs/2509.24478">A Text-To-Text Alignment Algorithm for Better Evaluation of Modern Speech Recognition Systems</a></h3>
+						<p class="authors">Lasse Borgholt, <strong>Jakob Havtorn</strong>, Christian Igel, Lars Maaløe, Zheng-Hua Tan</p>
+						<p class="venue">ICASSP 2026, IEEE, Barcelona.</p>
+						<p class="tags"><a href="https://arxiv.org/abs/2509.24478">[arXiv]</a><a href="https://github.com/corticph/error-align">[code]</a></p>
+					</div>
+				</li>
+				<li class="entry">
+					<span class="when">2024</span>
+					<div>
+						<h3><a href="https://doi.org/10.1038/s41746-023-00980-y">A retrospective study on machine learning-assisted stroke recognition for medical helpline calls</a></h3>
+						<p class="authors">Jonathan Wenstrup, <strong>Jakob Drachmann Havtorn</strong>, Lasse Borgholt, Stig Nikolaj Blomberg, Lars Maaløe, Michael R. Sayre, Hanne Christensen, Christina Kruuse</p>
+						<p class="venue">npj Digital Medicine.</p>
+						<p class="tags"><a href="https://doi.org/10.1038/s41746-023-00980-y">[DOI]</a></p>
+					</div>
+				</li>
+				<li class="entry">
+					<span class="when">2023</span>
+					<div>
+						<h3><a href="https://arxiv.org/abs/2307.02321">MSViT: Dynamic Mixed-Scale Tokenization for Vision Transformers</a></h3>
+						<p class="authors"><strong>Jakob D. Havtorn</strong>, Amélie Royer, Tijmen Blankevoort, Babak Ehteshami Bejnordi</p>
+						<p class="venue">ICCV 2023 Workshop on New Ideas in Vision Transformers.</p>
+						<p class="tags"><a href="https://arxiv.org/abs/2307.02321">[arXiv]</a></p>
+					</div>
+				</li>
+				<li class="entry">
+					<span class="when">2023</span>
+					<div>
+						<h3><a href="https://arxiv.org/abs/2304.10909">Automated Medical Coding on MIMIC-III and MIMIC-IV: A Critical Review and Replicability Study</a></h3>
+						<p class="authors">Joakim Edin, Alexander Junge, <strong>Jakob D. Havtorn</strong>, Lasse Borgholt, Maria Maistro, Tuukka Ruotsalo, Lars Maaløe</p>
+						<p class="venue">SIGIR 2023, Proceedings of the 46th International ACM SIGIR Conference.</p>
+						<p class="tags"><a href="https://arxiv.org/abs/2304.10909">[arXiv]</a></p>
+					</div>
+				</li>
+				<li class="entry">
+					<span class="when">2022</span>
+					<div>
+						<h3><a href="https://arxiv.org/abs/2205.10643">Self-supervised speech representation learning: A review</a></h3>
+						<p class="authors">Abdelrahman Mohamed, Hung-yi Lee, Lasse Borgholt, <strong>Jakob D. Havtorn</strong>, Joakim Edin, Christian Igel, Katrin Kirchhoff, Shang-Wen Li, Karen Livescu, Lars Maaløe, Tara N. Sainath, Shinji Watanabe</p>
+						<p class="venue">IEEE Journal of Selected Topics in Signal Processing.</p>
+						<p class="tags"><a href="https://arxiv.org/abs/2205.10643">[arXiv]</a></p>
+					</div>
+				</li>
+				<li class="entry">
+					<span class="when">2021</span>
+					<div>
+						<h3><a href="http://proceedings.mlr.press/v139/havtorn21a.html">Hierarchical VAEs Know What They Don't Know</a></h3>
+						<p class="authors"><strong>Jakob D. Havtorn</strong>, Jes Frellsen, Søren Hauberg, Lars Maaløe</p>
+						<p class="venue">ICML 2021, Proceedings of the 38th International Conference on Machine Learning.</p>
+						<p class="tags"><a href="http://proceedings.mlr.press/v139/havtorn21a.html">[PMLR]</a><a href="https://github.com/JakobHavtorn/hvae-oodd">[code]</a></p>
+					</div>
+				</li>
+				<li class="entry">
+					<span class="when">2021</span>
+					<div>
+						<h3><a href="https://arxiv.org/abs/2102.09928">Do end-to-end speech recognition models care about context?</a></h3>
+						<p class="authors">Lasse Borgholt, <strong>Jakob D. Havtorn</strong>, Željko Agić, Anders Søgaard, Lars Maaløe, Christian Igel</p>
+						<p class="venue">Interspeech 2021.</p>
+						<p class="tags"><a href="https://arxiv.org/abs/2102.09928">[arXiv]</a></p>
+					</div>
+				</li>
+				<li class="entry">
+					<span class="when">2020</span>
+					<div>
+						<h3><a href="https://aclanthology.org/2020.acl-main.215/">MultiQT: Multimodal learning for real-time question tracking in speech</a></h3>
+						<p class="authors"><strong>Jakob D. Havtorn</strong>, Jan Latko, Joakim Edin, Lasse Borgholt, Lars Maaløe, Lorenzo Belgrano, Nicolai F. Jacobsen, Regitze Sdun, Željko Agić</p>
+						<p class="venue">ACL 2020, Proceedings of the 58th Annual Meeting of the Association for Computational Linguistics.</p>
+						<p class="tags"><a href="https://aclanthology.org/2020.acl-main.215/">[ACL]</a></p>
+					</div>
+				</li>
+			</ol>
+		</section>
 
-	<h2>Experience</h2>
-	<hr></hr>
-    <table id='exp'>
-        <tr>
-            <td>
-                <span class='role'>Staff R&D Specialist</span><br>
-                Corti<br>
-                <span class='period'>August 2023 - Present</span>
-            </td>
-        </tr>
-        <tr>
-            <td>
-                <span class='role'>Research Intern</span><br>
-                Qualcomm AI Research, Amsterdam<br>
-                <span class='period'>May 2022 - September 2022</span>
-            </td>
-        </tr>
-        <tr>
-            <td>
-                <span class='role'>Research Principal and PhD Student</span><br>
-                Corti<br>
-                <span class='period'>August 2020 - August 2023</span>
-            </td>    
-        </tr>    
-        <tr>
-            <td>
-                <span class='role'>Lead Machine Learning Engineer</span><br>
-                Corti<br>
-                <span class='period'>August 2019 - August 2020</span>
-            </td>
-        </tr>
-        <tr>
-            <td>
-                <span class='role'>Machine Learning Engineer</span><br>
-                Corti<br>
-                <span class='period'>August 2018 - August 2019</span>
-            </td>
-        </tr>
-    </table>
+		<section aria-labelledby="experience">
+			<h2 id="experience">Experience</h2>
 
-    <h2>Education</h2>
-	<hr></hr>
-    <table id='edu'>
-        <tr>
-            <td>
-                <span class='role'>PhD, Machine Learning</span><br>
-                Technical University of Denmark<br>
-                <span class='period'>September 2020 - December 2023</span>
-            </td>
-        </tr>
-        <tr>
-            <td>
-                <span class='role'>Master of Science in Engineering, Mathematical Modelling and Computation</span><br>
-                Technical University of Denmark<br>
-                <span class='period'>September 2016 - July 2018</span>
-            </td>
-        </tr>
-        <tr>
-            <td>
-                <span class='role'>Bachelor of Science in Engineering, Physics</span><br>
-                Techincal University of Denmark<br>
-                <span class='period'>September 2013 - July 2016</span>
-            </td>
-        </tr>
-    </table>
+			<ol class="entries">
+				<li class="entry">
+					<span class="when">2023 – now</span>
+					<div>
+						<h3>Tech Lead, Speech Recognition</h3>
+						<p class="org">Corti, Copenhagen</p>
+						<p class="note">Staff R&amp;D Specialist. Real-time and batch medical speech recognition, from model training to production APIs.</p>
+					</div>
+				</li>
+				<li class="entry">
+					<span class="when">2022</span>
+					<div>
+						<h3>Research Intern</h3>
+						<p class="org">Qualcomm AI Research, Amsterdam</p>
+						<p class="note">Efficient tokenization for vision transformers, with Amélie Royer.</p>
+					</div>
+				</li>
+				<li class="entry">
+					<span class="when">2020 – 2023</span>
+					<div>
+						<h3>Research Principal and Industrial PhD Student</h3>
+						<p class="org">Corti and Technical University of Denmark</p>
+						<p class="note">Deep generative models and uncertainty quantification for medical audio and text.</p>
+					</div>
+				</li>
+				<li class="entry">
+					<span class="when">2019 – 2020</span>
+					<div>
+						<h3>Lead Machine Learning Engineer</h3>
+						<p class="org">Corti, Copenhagen</p>
+					</div>
+				</li>
+				<li class="entry">
+					<span class="when">2018 – 2019</span>
+					<div>
+						<h3>Machine Learning Engineer</h3>
+						<p class="org">Corti, Copenhagen</p>
+					</div>
+				</li>
+			</ol>
+		</section>
+
+		<section aria-labelledby="education">
+			<h2 id="education">Education</h2>
+
+			<ol class="entries">
+				<li class="entry">
+					<span class="when">2020 – 2023</span>
+					<div>
+						<h3>PhD, Machine Learning</h3>
+						<p class="org">Technical University of Denmark</p>
+						<p class="note">Thesis: <a href="https://orbit.dtu.dk/en/publications/uncertainty-and-the-medical-interview-towards-self-assessment-in-">Uncertainty and the Medical Interview: Towards Self-Assessment in Machine Learning Models</a>.</p>
+					</div>
+				</li>
+				<li class="entry">
+					<span class="when">2016 – 2018</span>
+					<div>
+						<h3>MSc, Mathematical Modelling and Computation</h3>
+						<p class="org">Technical University of Denmark</p>
+					</div>
+				</li>
+				<li class="entry">
+					<span class="when">2013 – 2016</span>
+					<div>
+						<h3>BSc, Physics</h3>
+						<p class="org">Technical University of Denmark</p>
+					</div>
+				</li>
+			</ol>
+		</section>
+
+		<footer>
+			<p>Copenhagen, Denmark. ORCID <a href="https://orcid.org/0000-0002-4849-0817">0000-0002-4849-0817</a>. This site is plain HTML and CSS, with no tracking and no build step.</p>
+			<p><a href="https://github.com/JakobHavtorn/jakobhavtorn.github.io">Source on GitHub</a></p>
+		</footer>
+	</main>
 </body>
+
 </html>
