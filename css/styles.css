@@ -1,0 +1,330 @@
+/* Jakob D. Havtorn — personal site.
+   Plain CSS, no build step, no JavaScript.
+   Light and dark tokens; viridis-derived accents. */
+
+:root {
+  color-scheme: light dark;
+
+  --paper: #f4f6f3;
+  --ink: #222b3f;
+  --ink-soft: #5b6477;
+  --line: #c6d0d2;
+  --hairline: #e3e9e8;
+  --signal: #0b7f8d;
+  --violet: #5b4bb3;
+  --green: #1b7a4b;
+  --ember: #9c6f00;
+  --rule-1: #3f6fa0;
+  --rule-2: #21918c;
+  --rule-3: #d3a017;
+
+  --display: "STIX Two Text", Georgia, "Times New Roman", serif;
+  --mono: "IBM Plex Mono", ui-monospace, "SF Mono", Menlo, monospace;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --paper: #0d1418;
+    --ink: #e7eee9;
+    --ink-soft: #98a7a3;
+    --line: #263a3f;
+    --hairline: #1d2c30;
+    --signal: #3fc6b4;
+    --violet: #a99df0;
+    --green: #56c288;
+    --ember: #e4c05a;
+    --rule-1: #5d8fc9;
+    --rule-2: #3ec3ae;
+    --rule-3: #e9c653;
+  }
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--display);
+  font-size: 1.0625rem;
+  line-height: 1.62;
+  color: var(--ink);
+  background: var(--paper);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+.wrap {
+  max-width: 46rem;
+  margin-inline: auto;
+  padding: clamp(1.5rem, 5vw, 4.5rem) clamp(1.25rem, 5vw, 2.25rem) 4rem;
+}
+
+/* ---------- links ---------- */
+
+a {
+  color: var(--signal);
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-decoration-color: color-mix(in srgb, var(--signal) 40%, transparent);
+  text-underline-offset: 3px;
+  transition: text-decoration-color 0.15s ease;
+}
+
+a:hover {
+  text-decoration-color: var(--signal);
+}
+
+:focus-visible {
+  outline: 2px solid var(--signal);
+  outline-offset: 3px;
+  border-radius: 2px;
+}
+
+::selection {
+  background: color-mix(in srgb, var(--signal) 22%, transparent);
+}
+
+/* ---------- hero ---------- */
+
+h1 {
+  font-size: clamp(2.6rem, 8vw, 4.2rem);
+  font-weight: 600;
+  line-height: 1.05;
+  letter-spacing: -0.01em;
+}
+
+.role {
+  margin-top: 0.4rem;
+  font-size: 1.22rem;
+  font-style: italic;
+  color: var(--signal);
+}
+
+figure {
+  margin-top: 2.1rem;
+}
+
+.spectrogram {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+  -webkit-mask-image: linear-gradient(to right, #000 82%, transparent 100%);
+  mask-image: linear-gradient(to right, #000 82%, transparent 100%);
+}
+
+.bio {
+  margin-top: 1.35rem;
+  max-width: 34rem;
+}
+
+.bio + .bio {
+  margin-top: 0.9rem;
+}
+
+.contact {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem 1.5rem;
+  margin-top: 1.9rem;
+  font-family: var(--mono);
+  font-size: 0.85rem;
+}
+
+/* ---------- sections ---------- */
+
+section {
+  margin-top: 3.9rem;
+}
+
+h2 {
+  padding-top: 1.5rem;
+  border-top: 2px solid;
+  border-image: linear-gradient(90deg, var(--rule-1) 0%, var(--rule-2) 45%, var(--rule-3) 100%) 1;
+  font-size: 1.45rem;
+  font-weight: 600;
+  line-height: 1.2;
+}
+
+.lede {
+  margin-top: 0.45rem;
+  font-size: 0.95rem;
+  color: var(--ink-soft);
+}
+
+/* ---------- entries: publications, experience, education ---------- */
+
+ol.entries,
+ul.entries {
+  list-style: none;
+}
+
+.entry {
+  display: grid;
+  grid-template-columns: 5.6rem 1fr;
+  column-gap: 1.6rem;
+  padding-block: 1.3rem;
+}
+
+.entry + .entry {
+  border-top: 1px solid var(--hairline);
+}
+
+.when {
+  font: 500 0.8rem/1.7 var(--mono);
+  color: var(--ink-soft);
+  white-space: nowrap;
+}
+
+.entry h3 {
+  font-size: 1.12rem;
+  font-weight: 600;
+  line-height: 1.35;
+}
+
+.entry h3 a {
+  color: inherit;
+  text-decoration-color: color-mix(in srgb, var(--ink) 35%, transparent);
+}
+
+.entry h3 a:hover {
+  text-decoration-color: var(--ink);
+}
+
+.authors {
+  margin-top: 0.3rem;
+  font-size: 0.98rem;
+  color: var(--ink-soft);
+}
+
+.authors strong {
+  color: var(--ink);
+  font-weight: 600;
+}
+
+.venue {
+  font-style: italic;
+  font-size: 0.98rem;
+}
+
+.org {
+  margin-top: 0.15rem;
+  color: var(--ink-soft);
+}
+
+.note {
+  margin-top: 0.3rem;
+  font-size: 0.95rem;
+  color: var(--ink-soft);
+}
+
+.tags {
+  margin-top: 0.35rem;
+  font-family: var(--mono);
+  font-size: 0.78rem;
+}
+
+.tags a {
+  margin-right: 0.9rem;
+  color: var(--violet);
+}
+
+.tags a.t-code {
+  color: var(--green);
+}
+
+.tags a.t-data {
+  color: var(--ember);
+}
+
+/* ---------- footer ---------- */
+
+footer {
+  margin-top: 4.5rem;
+  padding-top: 1.3rem;
+  border-top: 1px solid var(--line);
+  font: 400 0.82rem/1.7 var(--mono);
+  color: var(--ink-soft);
+}
+
+footer a {
+  margin-right: 0.7rem;
+}
+
+/* ---------- motion: one moment, and none for those who ask ---------- */
+
+@media (prefers-reduced-motion: no-preference) {
+  .rise {
+    animation: rise 0.8s cubic-bezier(0.2, 0.6, 0.3, 1) 0.15s both;
+  }
+
+  @keyframes rise {
+    from {
+      opacity: 0;
+      transform: translateY(10px);
+    }
+
+    to {
+      opacity: 1;
+      transform: none;
+    }
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+/* ---------- small screens ---------- */
+
+@media (max-width: 40rem) {
+  .entry {
+    grid-template-columns: 1fr;
+    row-gap: 0.15rem;
+  }
+
+  .when {
+    font-size: 0.75rem;
+  }
+}
+
+/* ---------- print ---------- */
+
+@media print {
+  body {
+    background: #fff;
+    color: #000;
+    font-size: 11pt;
+  }
+
+  .wrap {
+    max-width: none;
+    padding: 0;
+  }
+
+  figure,
+  footer {
+    display: none;
+  }
+
+  a {
+    color: #000;
+    text-decoration: none;
+  }
+
+  section {
+    margin-top: 1.6rem;
+  }
+
+  .entry {
+    padding-block: 0.7rem;
+  }
+}
