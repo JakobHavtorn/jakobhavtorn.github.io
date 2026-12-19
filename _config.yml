@@ -1,0 +1,18 @@
+title: Jakob D. Havtorn
+url: https://jakobhavtorn.github.io
+description: >-
+  Jakob D. Havtorn, Tech Lead for Speech Recognition at Corti in Copenhagen.
+  Machine learning researcher in medical speech recognition, deep generative
+  models and uncertainty quantification.
+
+permalink: /writing/:title/
+
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: post
+
+exclude:
+  - README.md
